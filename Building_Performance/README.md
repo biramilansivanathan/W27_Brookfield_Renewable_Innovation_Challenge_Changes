@@ -16,19 +16,9 @@ Your solution should communicate how the proposed design can be implemented and 
 - Sensor measurements
 - Any other materials that effectively demonstrate your idea
 
-## Overview
-In this challenge you will:
-
-- **Choose** either Sub-problem 1a or 1b
-- **Research** an existing or future UW building
-- **Develop** a sustainable solution
-- **Support** your proposal with data or prototypes
-- **Present** your solution to the judges
-
 ## Table of Contents
 
 - [Challenge](#challenge)
-- [Overview](#overview)
 - [Sub-problem 1a: Improving Building Performance](#-sub-problem-1a-improving-building-performance)
   - [Requirements](#requirements)
   - [Design Flexibility](#design-flexibility)
